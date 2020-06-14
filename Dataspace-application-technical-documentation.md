@@ -14,9 +14,8 @@ dataspace.py (the main file), classes.py (contains class definitions) and some a
 \
  directory static: contains the uploaded CSV files and their ".meta" files. The meta files contain descriptions of the contents of the CSV files
 
-## Program flow example: The main page.
-[When the user](#appmain)
-arrives on the main page of the application, database.py invokes the appmain function. This is because the application's route (URL) matches with the directive to call appmain.
+## Program flow example: The main page
+When the user arrives on the main page of the application, database.py invokes the appmain function. This is because the application's route (URL) matches with the directive to call appmain.
 
 After setting some global variables, appmain constructs an object of type MetaList. A MetaList represents the list of meta data information of CSV files managed by the application. When the MetaList constructor is executed, it reads the CVS meta information from the ".meta" files of the static directory (see above).
 
