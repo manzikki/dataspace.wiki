@@ -23,4 +23,10 @@ We now have the meta information of the CSV files, but it needs to shown to the 
 
 Since home.html is a front page template, it first calls another template (layout.html) that adds the menu bar and header elements on the page. After that, the main view of CSV files, their descriptions and their fields are built on the page by iterating over the elements of the MetaList variable.
 
+## Program flow example: Login
 
+The login functionality is invoked by the URL /login calling the function login. This method is simple and it uses the WTF form library with
+`    form = LoginForm()`
+    `if form.validate_on_submit():`
+`..`
+The LoginForm is a class inside the forms.py containing only 3 lines: getting the username, password and building a submit button. The form's field are passed to the function login that verifies them. If the verification is successful, the username is added to the session. For functions that require that the user is logged in as the admin, the following check can be used: if 'username' in session and session['username'] == ADMIN_USERNAME ..
