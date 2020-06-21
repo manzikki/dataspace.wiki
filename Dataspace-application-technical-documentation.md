@@ -26,7 +26,15 @@ Since home.html is a front page template, it first calls another template (layou
 ## Program flow example: Login
 
 The login functionality is invoked by the URL /login calling the function login. This method is simple and it uses the WTF form library with
+
 `    form = LoginForm()`
     `if form.validate_on_submit():`
 `..`
+
 The LoginForm is a class inside the forms.py containing only 3 lines: getting the username, password and building a submit button. The form's field are passed to the function login that verifies them. If the verification is successful, the username is added to the session. For functions that require that the user is logged in as the admin, the following check can be used: if 'username' in session and session['username'] == ADMIN_USERNAME ..
+
+## Program flow example: Edit file metadata
+
+The CSV file metadata consists of the file's description, and meta data related to each of its fields.
+The functionality is invoked by the URL /editmeta. Since the edit request is sent from the main page with the file name as a parameter, we read it to variable "myfile". A MetaInfo object (from classes.py) is constructed with myfile as parameter. The constructor does not read the data, so we read the existing metadata by mymeta.read_from_file. Next, we use the CSV file to read a sample line using getfieldsamples and get the field metadata using get_fieldlist.
+This data is passed to template fileedit.html.
