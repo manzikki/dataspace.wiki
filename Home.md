@@ -11,6 +11,6 @@ Functionality available without login: Download files, Download as RDF.
 Functionality available as admin: Upload files, edit file meta data, create collections, merge files and download the result.
 
 Installing:
-Please see the install.txt file at https://sourceforge.net/projects/simple-dataspace-management/
+Please see the install.txt file https://github.com/manzikki/dataspace/blob/master/install.txt
 
 [Programmer documentation](https://github.com/manzikki/dataspace/wiki/Dataspace-application-technical-documentation). 
